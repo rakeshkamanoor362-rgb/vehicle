@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -13,11 +14,11 @@
     </parent>
 
     <groupId>com.example</groupId>
-    <artifactId>student-records</artifactId>
+    <artifactId>smartfleet</artifactId>
     <version>1.0.0</version>
 
-    <name>Student Records</name>
-    <description>Student Records Management System</description>
+    <name>SmartFleet</name>
+    <description>Smart Vehicle Management System</description>
 
     <properties>
         <java.version>21</java.version>
@@ -31,6 +32,7 @@
     </dependencies>
 
     <build>
+        <finalName>smartfleet</finalName>
         <plugins>
             <plugin>
                 <groupId>org.springframework.boot</groupId>
