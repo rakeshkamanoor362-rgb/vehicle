@@ -3,15 +3,21 @@ FROM maven:3.9.9-eclipse-temurin-21 AS build
 
 WORKDIR /app
 
+# Copy Maven configuration
 COPY pom.xml .
 
+# Copy Java source code and resources
+COPY src ./src
 
+# Build Spring Boot application
 RUN mvn -B clean package -DskipTests
 
+# Runtime stage
 FROM eclipse-temurin:21-jre
 
 WORKDIR /app
 
+# Copy generated JAR
 COPY --from=build /app/target/smartfleet.jar app.jar
 
 EXPOSE 8080
