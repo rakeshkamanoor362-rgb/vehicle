@@ -7,7 +7,6 @@ WORKDIR /app
 COPY pom.xml .
 
 # Copy Java source code and resources
-COPY src ./src
 
 # Build Spring Boot application
 RUN mvn -B clean package -DskipTests
